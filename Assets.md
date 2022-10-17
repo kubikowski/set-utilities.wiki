@@ -1,3 +1,5 @@
+## Set Operations:
+
 ### difference of ABC
 [[/assets/difference.svg|difference]]
 
@@ -9,3 +11,8 @@
 
 ### symmetric difference of ABC
 [[/assets/xor.svg|xor]]
+
+## Set Comparisons:
+
+### equivalence of AB
+[[/assets/equivalence.svg|equivalence]]
