@@ -1,5 +1,3 @@
-## Assets:
-
 ### difference of ABC
 [[/assets/difference.svg|difference]]
 
