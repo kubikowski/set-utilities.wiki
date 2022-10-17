@@ -16,3 +16,9 @@
 
 ### equivalence of AB
 [[/assets/equivalence.svg|equivalence]]
+
+### subset of AB
+[[/assets/subset.svg|subset]]
+
+### superset of AB
+[[/assets/superset.svg|superset]]
