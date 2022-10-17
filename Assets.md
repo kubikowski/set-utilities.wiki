@@ -17,7 +17,7 @@
 ### equivalence of AB
 [[/assets/equivalence.svg|equivalence]]
 
-## disjoint of AB
+### disjoint of AB
 [[/assets/disjoint.svg|disjoint]]
 
 ### subset of AB
