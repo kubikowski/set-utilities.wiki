@@ -1,9 +1,13 @@
 ## Assets:
 
+### difference of ABC
 [[/assets/difference.svg|difference]]
 
+### intersection of ABC
 [[/assets/intersection.svg|intersection]]
 
+### union of ABC
 [[/assets/union.svg|union]]
 
+### symmetric difference of ABC
 [[/assets/xor.svg|xor]]
