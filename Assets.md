@@ -23,5 +23,11 @@
 ### subset of AB
 [[/assets/subset.svg|subset]]
 
+### proper subset of AB
+[[/assets/proper-subset.svg|proper subset]]
+
 ### superset of AB
 [[/assets/superset.svg|superset]]
+
+### proper superset of AB
+[[/assets/proper-superset.svg|proper superset]]
