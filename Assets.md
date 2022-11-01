@@ -20,6 +20,9 @@
 ### disjoint of AB
 [[/assets/disjoint.svg|disjoint]]
 
+### pairwise disjoint of ABC
+[[/assets/pairwise-disjoint.svg|pairwise disjoint]]
+
 ### subset of AB
 [[/assets/subset.svg|subset]]
 
