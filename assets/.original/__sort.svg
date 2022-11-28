@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="120"
+   height="48"
+   viewBox="0 0 120 48"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.1 (8a69933317, 2022-10-28, custom)"
+   sodipodi:docname="__sort.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="10.791479"
+     inkscape:cx="59.30605"
+     inkscape:cy="26.826721"
+     inkscape:window-width="1920"
+     inkscape:window-height="962"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer4" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="B"
+     style="display:inline">
+    <g
+       inkscape:groupmode="layer"
+       id="layer7"
+       inkscape:label="Regions">
+      <circle
+         style="display:inline;opacity:1;fill:#ffffff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle259"
+         cx="96"
+         cy="24"
+         r="22.5"
+         inkscape:label="A" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle435"
+         cx="96"
+         cy="36"
+         r="7.4999995"
+         inkscape:label="Z" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle437"
+         cx="107.5"
+         cy="24.5"
+         r="7.4999995"
+         inkscape:label="Y" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle439"
+         cx="84.5"
+         cy="24.5"
+         r="7.4999995"
+         inkscape:label="X" />
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       id="layer5"
+       inkscape:label="Titles">
+      <path
+         d="m 97.540003,34.036002 q -0.256,0.352 -0.576,0.84 -0.312,0.48 -0.64,1.008 -0.328,0.528 -0.64,1.064 -0.304,0.528 -0.536,0.968 h 2.456 v 0.56 h -3.208 v -0.432 q 0.248,-0.504 0.544,-1.032 0.304,-0.536 0.616,-1.048 0.312,-0.512 0.624,-0.992 0.312,-0.48 0.6,-0.888 h -2.264 v -0.56 h 3.024 z"
+         id="path884"
+         inkscape:label="Z"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="m 107.176,26.976 v -1.84 q -0.488,-0.8 -0.888,-1.56 -0.392,-0.76 -0.688,-1.552 h 0.736 q 0.232,0.672 0.528,1.288 0.304,0.608 0.648,1.256 0.368,-0.68 0.648,-1.288 0.288,-0.616 0.52,-1.256 h 0.72 q -0.304,0.784 -0.696,1.528 -0.392,0.744 -0.872,1.568 v 1.856 z"
+         id="path887"
+         inkscape:label="Y"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="m 85.572002,26.976 q -0.088,-0.216 -0.208,-0.488 -0.12,-0.272 -0.256,-0.56 -0.136,-0.288 -0.296,-0.576 -0.152,-0.288 -0.32,-0.536 -0.28,0.448 -0.56,1.032 -0.28,0.576 -0.52,1.128 h -0.712 q 0.264,-0.592 0.616,-1.28 0.352,-0.696 0.752,-1.336 l -1.288,-2.336 h 0.728 l 0.968,1.896 1.04,-1.896 h 0.712 l -1.312,2.312 q 0.384,0.624 0.744,1.296 0.36,0.672 0.64,1.344 z"
+         id="path890"
+         inkscape:label="X"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="m 97.232002,15.476 -0.296,-1.296 h -1.904 l -0.288,1.296 h -0.672 q 0.136,-0.528 0.304,-1.144 0.168,-0.616 0.36,-1.264 0.2,-0.648 0.416,-1.296 0.216,-0.656 0.456,-1.248 h 0.816 q 0.232,0.592 0.44,1.248 0.216,0.648 0.4,1.296 0.192,0.648 0.36,1.264 0.168,0.616 0.304,1.144 z m -1.24,-4.376 q -0.184,0.504 -0.4,1.168 -0.216,0.664 -0.408,1.368 h 1.6 q -0.184,-0.72 -0.4,-1.384 -0.208,-0.672 -0.392,-1.152 z"
+         id="path1427"
+         inkscape:label="A"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+    </g>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer8"
+     inkscape:label="signature 1"
+     style="display:inline">
+    <circle
+       style="display:inline;fill:#ffffff;stroke:#000000;stroke-width:0;stroke-dasharray:none"
+       id="circle346"
+       cx="60"
+       cy="24"
+       inkscape:label="outline"
+       r="11.999999" />
+    <path
+       d="M 62.703125,29.886719 H 62 l -3.078125,-3.078125 0.9375,-0.9375 1.828125,1.828125 v -9.53125 h 1.328125 v 9.53125 l 1.8125,-1.828125 0.9375,0.9375 z M 57.3125,18.113281 h 0.703125 l 3.0625,3.078125 -0.9375,0.9375 -1.8125,-1.828125 v 9.53125 H 57 v -9.53125 l -1.828125,1.828125 -0.9375,-0.9375 z"
+       id="path417"
+       style="display:inline;font-size:16px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono'"
+       inkscape:label="Arrows" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="A">
+    <g
+       inkscape:groupmode="layer"
+       id="g1169"
+       inkscape:label="Regions"
+       style="display:inline;opacity:1;fill:#2a7fff">
+      <circle
+         style="display:inline;opacity:1;fill:#ffffff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="path111"
+         cx="24"
+         cy="24"
+         r="22.5"
+         inkscape:label="A" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle1247"
+         cx="24"
+         cy="35.5"
+         r="7.4999995"
+         inkscape:label="Z" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle1249"
+         cx="35.5"
+         cy="24"
+         r="7.4999995"
+         inkscape:label="Y" />
+      <circle
+         style="display:inline;opacity:1;fill:#2a7fff;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+         id="circle1251"
+         cx="12.5"
+         cy="24"
+         r="7.4999995"
+         inkscape:label="X" />
+    </g>
+    <g
+       inkscape:groupmode="layer"
+       id="layer4"
+       inkscape:label="Titles"
+       style="display:inline">
+      <path
+         d="m 37.04,22.036 q -0.256,0.352 -0.576,0.84 -0.312,0.48 -0.64,1.008 -0.328,0.528 -0.64,1.064 -0.304,0.528 -0.536,0.968 h 2.456 v 0.56 h -3.208 v -0.432 q 0.248,-0.504 0.544,-1.032 0.304,-0.536 0.616,-1.048 0.312,-0.512 0.624,-0.992 0.312,-0.48 0.6,-0.888 h -2.264 v -0.56 h 3.024 z"
+         id="path422"
+         inkscape:label="Z"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="m 12.176,26.476 v -1.84 q -0.488,-0.8 -0.888,-1.56 -0.392,-0.76 -0.688,-1.552 h 0.736 q 0.232,0.672 0.528,1.288 0.304,0.608 0.648,1.256 0.368,-0.68 0.648,-1.288 0.288,-0.616 0.52,-1.256 h 0.72 q -0.304,0.784 -0.696,1.528 -0.392,0.744 -0.872,1.568 v 1.856 z"
+         id="path424"
+         inkscape:label="Y"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="m 25.072,37.976 q -0.088,-0.216 -0.208,-0.488 -0.12,-0.272 -0.256,-0.56 -0.136,-0.288 -0.296,-0.576 -0.152,-0.288 -0.32,-0.536 -0.28,0.448 -0.56,1.032 -0.28,0.576 -0.52,1.128 H 22.2 q 0.264,-0.592 0.616,-1.28 Q 23.168,36 23.568,35.36 L 22.28,33.024 h 0.728 l 0.968,1.896 1.04,-1.896 h 0.712 l -1.312,2.312 q 0.384,0.624 0.744,1.296 0.36,0.672 0.64,1.344 z"
+         id="path426"
+         inkscape:label="X"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono';display:inline" />
+      <path
+         d="M 25.232,14.976 24.936,13.68 h -1.904 l -0.288,1.296 h -0.672 q 0.136,-0.528 0.304,-1.144 0.168,-0.616 0.36,-1.264 0.2,-0.648 0.416,-1.296 0.216,-0.656 0.456,-1.248 h 0.816 q 0.232,0.592 0.44,1.248 0.216,0.648 0.4,1.296 0.192,0.648 0.36,1.264 0.168,0.616 0.304,1.144 z M 23.992,10.6 q -0.184,0.504 -0.4,1.168 -0.216,0.664 -0.408,1.368 h 1.6 Q 24.6,12.416 24.384,11.752 24.176,11.08 23.992,10.6 Z"
+         id="path428"
+         inkscape:label="A"
+         style="font-size:8px;line-height:1.25;font-family:'Ubuntu Mono';-inkscape-font-specification:'Ubuntu Mono'" />
+    </g>
+  </g>
+</svg>
