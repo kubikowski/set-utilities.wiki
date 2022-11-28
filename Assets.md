@@ -12,6 +12,7 @@
 ### symmetric difference of ABC
 [[/assets/xor.svg|xor]]
 
+
 ## Set Comparisons:
 
 ### equivalence of AB
@@ -34,3 +35,9 @@
 
 ### proper superset of AB
 [[/assets/proper-superset.svg|proper superset]]
+
+
+## Set Ordering:
+
+### sort of A
+[[/assets/sort.svg|sort]]
