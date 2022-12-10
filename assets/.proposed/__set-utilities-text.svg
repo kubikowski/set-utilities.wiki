@@ -24,9 +24,9 @@
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="2.436999"
-     inkscape:cx="56.216683"
-     inkscape:cy="29.339364"
+     inkscape:zoom="3.446437"
+     inkscape:cx="96.91168"
+     inkscape:cy="39.315966"
      inkscape:window-width="1920"
      inkscape:window-height="962"
      inkscape:window-x="0"
@@ -39,6 +39,10 @@
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="Text">
+    <path
+       id="path5836"
+       style="font-size:40px;line-height:1.25;font-family:'Latin Modern Math';-inkscape-font-specification:'Latin Modern Math';opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-opacity:1"
+       d="M 72 0 A 24 24 0 0 0 48 24 A 24 24 0 0 0 72 48 A 24 24 0 0 0 72.460938 47.966797 L 72.460938 48 L 263.53906 48 L 263.53906 47.966797 A 24 24 0 0 0 264 48 A 24 24 0 0 0 288 24 A 24 24 0 0 0 264 0 A 24 24 0 0 0 263.53906 0.033203125 L 263.53906 0 L 72.460938 0 L 72.460938 0.01171875 A 24 24 0 0 0 72 0 z " />
     <g
        aria-label="set-utilities"
        id="text1040"
