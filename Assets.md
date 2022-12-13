@@ -1,3 +1,9 @@
+## Branding:
+
+### set-utilities
+[[/assets/set-utilities.svg|set-utilities]]
+
+
 ## Set Operations:
 
 ### difference of ABC
@@ -15,7 +21,7 @@
 
 ## Set Comparisons:
 
-### equivalence of AB
+### equivalence of AB & BC
 [[/assets/equivalence.svg|equivalence]]
 
 ### disjoint of AB
@@ -24,16 +30,16 @@
 ### pairwise disjoint of ABC
 [[/assets/pairwise-disjoint.svg|pairwise disjoint]]
 
-### subset of AB
+### subset of AB & BC
 [[/assets/subset.svg|subset]]
 
-### proper subset of AB
+### proper subset of AB & BC
 [[/assets/proper-subset.svg|proper subset]]
 
-### superset of AB
+### superset of AB & BC
 [[/assets/superset.svg|superset]]
 
-### proper superset of AB
+### proper superset of AB & BC
 [[/assets/proper-superset.svg|proper superset]]
 
 
